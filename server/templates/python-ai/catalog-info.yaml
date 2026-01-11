@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: {{SERVICE_NAME}}
+  description: {{DESCRIPTION}}
+  tags:
+    - python
+    - fastapi
+    - redis
+    - ai
+spec:
+  type: service
+  lifecycle: production
+  owner: {{TEAM}}
+  system: idp-platform

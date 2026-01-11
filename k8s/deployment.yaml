@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: idp-portal
+  labels:
+    app: idp-portal 
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: idp-portal
+  template:
+    metadata:
+      labels:
+        app: idp-portal
+    spec:
+      containers:
+      - name: idp-portal-container
+        image: elif564/idp-portal:latest
+        ports:
+        - containerPort: 5173
+        env: 
+        - name: GITHUB_TOKEN
+          valueFrom:
+            secretKeyRef:
+              name: github-token-secret 
+              key: GITHUB_TOKEN         
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: idp-portal-service
+spec:
+  selector:
+    app: idp-portal
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 5173
