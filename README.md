@@ -1,6 +1,3 @@
-Hazırladığın README.md dosyasını, tamamen senin projenin şu anki gerçek yeteneklerine (canlı Kubernetes bağlantısı, gerçek loglar ve metrikler) odaklanacak şekilde Türkçeye çevirdim.
-
-Fazla olan (Tech Radar, FinOps gibi henüz yapmadığımız) kısımları ayıkladım ve projenin teknik gücünü (Kubernetes SDK entegrasyonu gibi) ön plana çıkardım.
 
 IDP - İç Geliştirici Portalı
 Cyberpunk/Enterprise estetiğine sahip, modern ve gerçek zamanlı verilerle çalışan İç Geliştirici Portalı (IDP).
